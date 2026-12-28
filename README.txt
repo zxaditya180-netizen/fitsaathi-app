@@ -1,9 +1,15 @@
-FitSaathi Redesign
+FitSaathi – Men's & Women's All Body Exercise Update
 
-1. Upload ALL files in this folder to the ROOT of your GitHub repository, replacing old files.
-2. Keep GitHub Pages enabled: Settings > Pages > Deploy from a branch > main > /(root).
-3. Wait for deployment, then open your GitHub Pages URL and refresh.
-4. If an old version remains, clear site cache or open in a private tab.
+Upload ALL files in this folder to the ROOT of your existing GitHub repository, replacing the old files.
 
-Features: separate designed screens, navigation, check-ins, gentle timer, food guide, flexible weekly plan, progress notes, local export/import, install prompt and offline cache.
-Data is stored locally in the browser. No cloud sync or server account. Notifications depend on browser/device support.
+What's included:
+- Men's Space now has its own “Men's All Body Exercises” button and 16 body-part categories.
+- Women's Space now has its own “Women's All Body Exercises” button and 16 body-part categories.
+- Each category opens its exercise list; each exercise opens its illustrated step-by-step guide.
+- The general All Exercises menu remains available from Home.
+- Updated service-worker cache version so phones fetch the new design.
+
+GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root).
+After committing, wait for the green Pages deployment check, then refresh the site. If an old screen remains, close the tab and reopen the site.
+
+The exercise library is shared for everyone; the separate Men’s/Women’s entry points are navigation choices, not different exercise restrictions.
