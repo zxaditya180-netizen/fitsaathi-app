@@ -1,15 +1,22 @@
-FitSaathi – Men's & Women's All Body Exercise Update
+FitSaathi Complete Working App
+================================
+1. Extract this ZIP.
+2. Upload index.html, manifest.webmanifest, sw.js and icon.svg to the ROOT of your GitHub repository.
+3. Commit changes and make sure GitHub Pages is enabled for main / root.
+4. Open your GitHub Pages URL. Use refresh if an older version appears.
 
-Upload ALL files in this folder to the ROOT of your existing GitHub repository, replacing the old files.
+Features:
+- Home dashboard and separate Men's Space / Women's Space / Everyone library.
+- 16 body-part categories and 40+ guided movement entries.
+- Individual exercise tutorial pages with step instructions.
+- Animated preview control (simple illustrative animation, not a real 3D mocap video).
+- Timer, practice completion, local progress history.
+- Profile photo upload (stored locally in this browser), name, remove photo.
+- Balanced food guide, settings, data export, PWA offline shell.
 
-What's included:
-- Men's Space now has its own “Men's All Body Exercises” button and 16 body-part categories.
-- Women's Space now has its own “Women's All Body Exercises” button and 16 body-part categories.
-- Each category opens its exercise list; each exercise opens its illustrated step-by-step guide.
-- The general All Exercises menu remains available from Home.
-- Updated service-worker cache version so phones fetch the new design.
-
-GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root).
-After committing, wait for the green Pages deployment check, then refresh the site. If an old screen remains, close the tab and reopen the site.
-
-The exercise library is shared for everyone; the separate Men’s/Women’s entry points are navigation choices, not different exercise restrictions.
+Honest limitations:
+- No cloud accounts or sync.
+- No AI body scan, body composition estimate, camera pose detection, or automatic form-accuracy percentage.
+- Profile photo is only a profile image; it is not used to infer body shape or health.
+- Movement demonstrations are simple illustrative animations and written steps, not medical or coaching certification.
+- Use comfortable movement, take breaks, and stop if something hurts.

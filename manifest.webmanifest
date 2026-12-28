@@ -1,10 +1,10 @@
 {
-  "name": "FitSaathi \u2014 Move Well",
+  "name": "FitSaathi - Movement Companion",
   "short_name": "FitSaathi",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0c1512",
-  "theme_color": "#101b17",
+  "background_color": "#071b18",
+  "theme_color": "#071b18",
   "icons": [
     {
       "src": "icon.svg",
