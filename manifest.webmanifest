@@ -1,0 +1,17 @@
+{
+  "name": "FitSaathi Free Fitness Planner",
+  "short_name": "FitSaathi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d1510",
+  "theme_color": "#101813",
+  "description": "Free workout, balanced food and habit planner",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
